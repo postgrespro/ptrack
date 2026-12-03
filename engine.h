@@ -24,6 +24,10 @@
 /*  #include "utils/relcache.h" */
 #include "access/hash.h"
 
+#if PG_VERSION_NUM >= 190000
+#include "port/atomics.h"
+#endif
+
 /* Persistent copy of ptrack.map to restore after crash */
 #define PTRACK_PATH "global/ptrack.map"
 /* Used for atomical crash-safe update of ptrack.map */

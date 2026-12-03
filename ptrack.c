@@ -52,6 +52,8 @@
 #if PG_VERSION_NUM >= 190000
 #include "storage/fd.h"
 #include "storage/shmem.h"
+#include "port/atomics.h"
+#include "storage/lwlock.h"
 #endif
 #include "utils/builtins.h"
 #include "utils/guc.h"
